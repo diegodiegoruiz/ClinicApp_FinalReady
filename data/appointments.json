@@ -1,0 +1,66 @@
+[
+  {
+    "id": "c1",
+    "patientId": "p2",
+    "doctorId": "d1",
+    "specialty": "Cardiolog\u00eda",
+    "datetime": "2025-10-09T09:30:00",
+    "notes": "Control hipertensi\u00f3n"
+  },
+  {
+    "id": "c2",
+    "patientId": "p1",
+    "doctorId": "d2",
+    "specialty": "Medicina General",
+    "datetime": "2025-10-07T14:00:00",
+    "notes": "Consulta general y ex\u00e1menes"
+  },
+  {
+    "id": "c3",
+    "patientId": "p3",
+    "doctorId": "d3",
+    "specialty": "Pediatr\u00eda",
+    "datetime": "2025-10-11T10:15:00",
+    "notes": "Vacunas y revisi\u00f3n"
+  },
+  {
+    "id": "c4",
+    "patientId": "p4",
+    "doctorId": "d2",
+    "specialty": "Medicina General",
+    "datetime": "2025-10-07T08:30:00",
+    "notes": "Dolor de garganta"
+  },
+  {
+    "id": "c5",
+    "patientId": "p5",
+    "doctorId": "d4",
+    "specialty": "Dermatolog\u00eda",
+    "datetime": "2025-10-12T11:00:00",
+    "notes": "Consulta lesiones cut\u00e1neas"
+  },
+  {
+    "id": "c6",
+    "patientId": "p6",
+    "doctorId": "d5",
+    "specialty": "Neurolog\u00eda",
+    "datetime": "2025-10-15T15:00:00",
+    "notes": "Estudio de migra\u00f1a cr\u00f3nica"
+  },
+  {
+    "id": "c7",
+    "patientId": "p7",
+    "doctorId": "d6",
+    "specialty": "Ortopedia",
+    "datetime": "2025-10-08T13:30:00",
+    "notes": "Dolor articular rodilla"
+  },
+  {
+    "id": "c8",
+    "patientId": "p8",
+    "doctorId": "d1",
+    "specialty": "Cardiolog\u00eda",
+    "datetime": "2025-10-10T09:00:00",
+    "notes": "Prueba de esfuerzo"
+  }
+]

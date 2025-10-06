@@ -1,0 +1,32 @@
+[
+  {
+    "id": "s1",
+    "name": "Cardiolog\u00eda",
+    "description": "Diagn\u00f3stico y tratamiento de enfermedades del coraz\u00f3n."
+  },
+  {
+    "id": "s2",
+    "name": "Medicina General",
+    "description": "Atenci\u00f3n integral y prevenci\u00f3n."
+  },
+  {
+    "id": "s3",
+    "name": "Pediatr\u00eda",
+    "description": "Atenci\u00f3n m\u00e9dica a ni\u00f1os y adolescentes."
+  },
+  {
+    "id": "s4",
+    "name": "Dermatolog\u00eda",
+    "description": "Tratamientos de piel, cabello y u\u00f1as."
+  },
+  {
+    "id": "s5",
+    "name": "Neurolog\u00eda",
+    "description": "Enfermedades del sistema nervioso."
+  },
+  {
+    "id": "s6",
+    "name": "Ortopedia",
+    "description": "Diagn\u00f3stico y tratamiento de lesiones y enfermedades musculoesquel\u00e9ticas."
+  }
+]

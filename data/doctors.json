@@ -1,0 +1,50 @@
+[
+  {
+    "id": "d1",
+    "firstName": "Lorena",
+    "lastName": "G\u00f3mez",
+    "specialty": "Cardiolog\u00eda",
+    "phone": "+57 315 999 1010",
+    "image": "medico_lorena.jpg"
+  },
+  {
+    "id": "d2",
+    "firstName": "Javier",
+    "lastName": "Mendoza",
+    "specialty": "Medicina General",
+    "phone": "+57 316 222 3333",
+    "image": "medico_javier.jpg"
+  },
+  {
+    "id": "d3",
+    "firstName": "Paula",
+    "lastName": "S\u00e1nchez",
+    "specialty": "Pediatr\u00eda",
+    "phone": "+57 317 444 5555",
+    "image": "medico_paula.jpg"
+  },
+  {
+    "id": "d4",
+    "firstName": "Ricardo",
+    "lastName": "Torres",
+    "specialty": "Dermatolog\u00eda",
+    "phone": "+57 318 555 6666",
+    "image": "medico_ricardo.jpg"
+  },
+  {
+    "id": "d5",
+    "firstName": "Sof\u00eda",
+    "lastName": "Uribe",
+    "specialty": "Neurolog\u00eda",
+    "phone": "+57 319 777 8888",
+    "image": "medico_sofia.jpg"
+  },
+  {
+    "id": "d6",
+    "firstName": "Tom\u00e1s",
+    "lastName": "Vargas",
+    "specialty": "Ortopedia",
+    "phone": "+57 320 444 1212",
+    "image": "medico_tomas.jpg"
+  }
+]

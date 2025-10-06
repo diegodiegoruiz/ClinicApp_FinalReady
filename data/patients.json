@@ -1,0 +1,82 @@
+[
+  {
+    "id": "p1",
+    "firstName": "Ana",
+    "lastName": "Barrera",
+    "dob": "1986-09-12",
+    "phone": "+57 310 555 0101",
+    "image": "paciente_ana.jpg"
+  },
+  {
+    "id": "p2",
+    "firstName": "Carlos",
+    "lastName": "\u00c1lvarez",
+    "dob": "1975-03-21",
+    "phone": "+57 300 111 2222",
+    "image": "paciente_carlos.jpg"
+  },
+  {
+    "id": "p3",
+    "firstName": "Mar\u00eda",
+    "lastName": "Cruz",
+    "dob": "1992-12-02",
+    "phone": "+57 312 444 3333",
+    "image": "paciente_maria.jpg"
+  },
+  {
+    "id": "p4",
+    "firstName": "Diego",
+    "lastName": "Fern\u00e1ndez",
+    "dob": "2001-06-10",
+    "phone": "+57 320 777 8888",
+    "image": "paciente_diego.jpg"
+  },
+  {
+    "id": "p5",
+    "firstName": "Elena",
+    "lastName": "Gonz\u00e1lez",
+    "dob": "1989-01-15",
+    "phone": "+57 311 222 3333",
+    "image": "paciente_elena.jpg"
+  },
+  {
+    "id": "p6",
+    "firstName": "Francisco",
+    "lastName": "Herrera",
+    "dob": "1968-07-22",
+    "phone": "+57 319 123 4567",
+    "image": "paciente_francisco.jpg"
+  },
+  {
+    "id": "p7",
+    "firstName": "Gabriela",
+    "lastName": "Ibarra",
+    "dob": "1995-04-30",
+    "phone": "+57 318 765 4321",
+    "image": "paciente_gabriela.jpg"
+  },
+  {
+    "id": "p8",
+    "firstName": "Hugo",
+    "lastName": "Jim\u00e9nez",
+    "dob": "1982-10-09",
+    "phone": "+57 317 888 9999",
+    "image": "paciente_hugo.jpg"
+  },
+  {
+    "id": "p9",
+    "firstName": "Isabel",
+    "lastName": "L\u00f3pez",
+    "dob": "1979-11-18",
+    "phone": "+57 316 101 2020",
+    "image": "paciente_isabel.jpg"
+  },
+  {
+    "id": "p10",
+    "firstName": "Juan",
+    "lastName": "Mar\u00edn",
+    "dob": "2000-05-05",
+    "phone": "+57 315 303 4040",
+    "image": "paciente_juan.jpg"
+  }
+]

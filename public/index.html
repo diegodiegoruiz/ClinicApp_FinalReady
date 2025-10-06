@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ClinicApp — Final Ready</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="brand">
+        <img src="/images/logo.png" alt="logo" class="logo">
+        <div>
+          <h1 id="title">ClinicApp — Final Ready</h1>
+          <div class="small">Demo funcional: tarjetas, búsqueda y exportación</div>
+        </div>
+      </div>
+      <div class="actions">
+        <button id="homeBtn" class="btn">Inicio</button>
+      </div>
+    </header>
+
+    <div class="menu-grid" id="menu">
+      <button class="menu-btn" data-view="patients">Pacientes</button>
+      <button class="menu-btn" data-view="doctors">Médicos</button>
+      <button class="menu-btn" data-view="specialties">Especialidades</button>
+      <button class="menu-btn" data-view="appointments">Citas</button>
+      <button class="menu-btn" data-view="datetime">Fecha y Hora</button>
+      <button class="menu-btn" data-view="medications">Medicamentos</button>
+    </div>
+
+    <main class="card" id="content">
+      <div id="welcome" class="center">Selecciona una sección para ver la lista completa.</div>
+    </main>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
